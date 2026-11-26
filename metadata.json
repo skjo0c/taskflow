@@ -1,0 +1,6 @@
+{
+  "name": "Taskflow",
+  "description": "Dockerized to-do list workspace with React, Node.js, PostgreSQL, Redis read-through caching and rate limiting, JWT authentication, and k6 load testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
